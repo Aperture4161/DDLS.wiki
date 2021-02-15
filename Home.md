@@ -17,5 +17,5 @@ The goal of DDLS is to create a tool using an AI system that picks a Disk Detain
 ## What are "Disk Detainer Locks"?
 _"A Disc-detainer (or disc lock, disk lock) is a lock design that uses rotating discs as locking components. In most designs, the discs interface with a sidebar when properly rotated to allow them to actuate the locking bolt. Disc-detainers are primarily associated with Abloy locks, but ABUS, Kryptonite, and many knock-off brands have begun making them, too."_ ~ Lockwiki.com
 In short, they are made up of multiple disks that have cutouts in them. When they are all rotated in the right amount (Normally by the key) a bar drops allowing the lock to open.
-## How Do I hope to accomplish this?
+## How do we hope to accomplish this?
 The hope is to use multiple servos to actuate a Disk Detainer lockpick. The design will be in that of Dremel shape.
