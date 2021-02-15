@@ -7,6 +7,7 @@ information out about the project.
 
 ## What does it look like?
 ![fb944bc6448d45ea278c6536b62b3bdd-1](https://user-images.githubusercontent.com/54447117/108002153-ad7b3600-6fbc-11eb-9cc7-fe808da4cad4.jpg)
+![1_1_5406664](https://user-images.githubusercontent.com/54447117/108002467-bddfe080-6fbd-11eb-8729-a67c51365305.jpg)
 
 This is a good representation of what our project will come to be. 
 
