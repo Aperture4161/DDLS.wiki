@@ -3,7 +3,9 @@ Welcome to the DDLS Wiki.
 This is where you can find all 
 information out about the project.
 
-![shopping](https://user-images.githubusercontent.com/54447117/108002010-2cbc3a00-6fbc-11eb-80e4-c0f2955238b5.png)
+## What does it look like?
+![fb944bc6448d45ea278c6536b62b3bdd-1](https://user-images.githubusercontent.com/54447117/108002153-ad7b3600-6fbc-11eb-9cc7-fe808da4cad4.jpg)
+This is a good representation of what our project will come to be. 
 
 ## What is the goal of DDLS?
 The goal of DDLS is to create a tool using an AI system that picks a Disk Detainer lock faster than an average skill picker. A system that is also capable of beating security traps and allowing a locksmith to open the lock quicker. 
