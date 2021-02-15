@@ -1,6 +1,8 @@
-#Project proposal
-The proposal of the project is to create a system that uses Q learning, A raspberry pie, and a Disk Detainer lockpick to pick Disk detainer locks.
-I hope to finish this project in 5 Months. 
+# Our project proposal
+Our hope in this project is to create a system that uses Q learning, A raspberry pi, and a Disk Detainer Lockpick to pick Disk Detainer Locks.
+We hope to finish this project in 5 Months. 
+
+## Work Process/Time Frame
 
 ## Project Expenses
 [Testing sets 2-3](https://www.banggood.com/Disc-Type-Padlock-with-Disc-Detainer-Lock-Pick-Bump-Key-Tool-Locksmith-Training-Skill-Tools-Set-p-1056301.html?utm_source=googleshopping&utm_medium=cpc_organic&gmcCountry=US&utm_content=minha&utm_campaign=minha-us-pc&currency=USD&createTmp=1&utm_source=googleshopping&utm_medium=cpc_bgs&utm_content=frank&utm_campaign=frank-ssc-us-all-newcustom-ncv90-0623&ad_id=443948744865&gclid=CjwKCAjwzvX7BRAeEiwAsXExo4L0gOZIQ0S8fRCoEO9qc6z4ZvpmroFY8J8tlgChXBWv-BUmqUaunxoC60sQAvD_BwE&cur_warehouse=CN)
